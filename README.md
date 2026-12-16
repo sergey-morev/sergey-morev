@@ -38,6 +38,7 @@ A documentation-first method for maintaining project state, decision authority, 
 
 **[ASFL — Agent-Assisted Security Feedback Loop](https://github.com/sergey-morev/agent-assisted-security-feedback-loop)**
 
+[![Pre-release v0.1.0-preview.1](https://img.shields.io/badge/Pre--release-v0.1.0--preview.1-6E604A?style=flat-square)](https://github.com/sergey-morev/agent-assisted-security-feedback-loop/releases/tag/v0.1.0-preview.1)
 [![Experimental Preview](https://img.shields.io/badge/Status-Experimental%20Preview-6E604A?style=flat-square)](https://github.com/sergey-morev/agent-assisted-security-feedback-loop/blob/be31ad0f73c6fc5fbe3691d23cbb031de348d1d9/README.md)
 [![Report template](https://img.shields.io/badge/Read-report%20template-334155?style=flat-square)](https://github.com/sergey-morev/agent-assisted-security-feedback-loop/blob/be31ad0f73c6fc5fbe3691d23cbb031de348d1d9/REPORT_TEMPLATE.md)
 
