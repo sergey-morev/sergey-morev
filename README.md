@@ -4,6 +4,7 @@
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6088--1880-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6088-1880)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sergemrv-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergemrv/)
+[![Email](https://img.shields.io/badge/email-smorev.research%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:smorev.research@gmail.com)
 [![Scope: personal, non-commercial](https://img.shields.io/badge/Scope-personal%20%2F%20non--commercial-475569?style=flat-square)](#scope--independence)
 
 ## About
@@ -20,6 +21,7 @@ This profile brings together selected experiments, computational models, and met
 
 **[Space Model Lab v3](https://github.com/sergey-morev/space-model-lab-v3)**
 
+[![GitHub Pages demo](https://img.shields.io/badge/Demo-GitHub%20Pages-16a34a?style=flat-square)](https://sergey-morev.github.io/space-model-lab-v3/)
 [![Educational sandbox](https://img.shields.io/badge/Type-educational%20sandbox-475569?style=flat-square)](https://github.com/sergey-morev/space-model-lab-v3/blob/8b59bfbbb5a9cf1661a4c489a07561baa8e58bd2/README.md)
 [![Verification scripts](https://img.shields.io/badge/Inspect-baseline%20script-334155?style=flat-square)](https://github.com/sergey-morev/space-model-lab-v3/blob/8b59bfbbb5a9cf1661a4c489a07561baa8e58bd2/src/dev/baseline.js)
 
@@ -45,6 +47,7 @@ An experimental guide for owners of AI-built applications to track unresolved se
 
 **[EBAC-T4](https://github.com/sergey-morev/Deterministic-Trace-Bound-Authorization-for-High-Risk-EHR-Writes)**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21281597.svg)](https://doi.org/10.5281/zenodo.21281597)
 [![Reference artifact v0.2.x](https://img.shields.io/badge/Status-reference%20v0.2.x-475569?style=flat-square)](https://github.com/sergey-morev/Deterministic-Trace-Bound-Authorization-for-High-Risk-EHR-Writes/blob/97889d1ff866defed16c7aa12aa80eecbcbe6793/README.md)
 [![Reference authorizer](https://img.shields.io/badge/Inspect-authorizer-334155?style=flat-square)](https://github.com/sergey-morev/Deterministic-Trace-Bound-Authorization-for-High-Risk-EHR-Writes/blob/97889d1ff866defed16c7aa12aa80eecbcbe6793/ref/authorizer.py)
 
@@ -52,6 +55,7 @@ A deterministic authorization reference implementation for one high-risk electro
 
 **[Clinical Verifiable Gates](https://github.com/sergey-morev/clinical-verifiable-gates)**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21328660.svg)](https://doi.org/10.5281/zenodo.21328660)
 [![Reference implementation](https://img.shields.io/badge/Type-reference%20implementation-475569?style=flat-square)](https://github.com/sergey-morev/clinical-verifiable-gates/blob/aec49f7bdc5adbc9cd4b439db063e92fc6e332f5/README.md)
 [![Case verifier](https://img.shields.io/badge/Inspect-case%20verifier-334155?style=flat-square)](https://github.com/sergey-morev/clinical-verifiable-gates/blob/aec49f7bdc5adbc9cd4b439db063e92fc6e332f5/core/case_verifier.py)
 
@@ -59,6 +63,7 @@ Deterministic gates for safety-sensitive clinical AI outputs using explicit cont
 
 **[Audit the Verifier](https://github.com/sergey-morev/audit-the-verifier)**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22081466.svg)](https://doi.org/10.5281/zenodo.22081466)
 [![C-03 inconclusive](https://img.shields.io/badge/C--03-inconclusive-6E604A?style=flat-square)](https://github.com/sergey-morev/audit-the-verifier/blob/4de6612be6ff2914ef54f6e8ebb65c5677c089e6/README.md)
 [![Evidence inspection](https://img.shields.io/badge/Read-evidence%20inspection-334155?style=flat-square)](https://github.com/sergey-morev/audit-the-verifier/blob/4de6612be6ff2914ef54f6e8ebb65c5677c089e6/docs/REPRODUCIBILITY.md)
 
@@ -83,7 +88,7 @@ Explaining science is just as important to me. I create short educational videos
 
 **[Modular Reasoning Framework (MRF)](https://github.com/sergey-morev/Modular-Reasoning-Framework-MRF)**
 
-[![Historical artifact](https://img.shields.io/badge/Status-historical%20%2F%20inactive-64748B?style=flat-square)](https://github.com/sergey-morev/Modular-Reasoning-Framework-MRF/blob/86390ec9f19517503f7a54e7dfa309a05b28a3af/README.md)
+[![Historical artifact — closed July 2026](https://img.shields.io/badge/Status-closed%20Jul%202026-94a3b8?style=flat-square)](https://github.com/sergey-morev/Modular-Reasoning-Framework-MRF/blob/86390ec9f19517503f7a54e7dfa309a05b28a3af/README.md)
 [![Case memo](https://img.shields.io/badge/Read-case%20memo-334155?style=flat-square)](https://github.com/sergey-morev/Modular-Reasoning-Framework-MRF/blob/86390ec9f19517503f7a54e7dfa309a05b28a3af/docs/CASE_MEMO_MRF.md)
 
 An early experiment in external reasoning orchestration for language models, closed in July 2026 and retained as an inactive historical artifact.
