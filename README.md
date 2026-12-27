@@ -17,7 +17,18 @@ This profile brings together selected experiments, computational models, and met
 
 ## Selected Projects
 
+[![9 selected projects](https://img.shields.io/badge/Selected_projects-9-23456B?style=flat-square)](#selected-projects)
+[![2 interactive labs](https://img.shields.io/badge/Interactive_labs-2-14765A?style=flat-square)](#scientific-modeling--education)
+[![3 projects with DOIs](https://img.shields.io/badge/Projects_with_DOIs-3-842E46?style=flat-square)](#medicine--clinical-ai)
+
+<!-- Counts cover Selected Projects only. Count each project once per category. Update when the selection, demos or DOI links change. -->
+
 ### Scientific Modeling & Education
+
+**Open a lab in your browser**
+
+<a href="https://sergey-morev.github.io/space-model-lab-v3/"><img src="assets/space.png" width="49%" alt="Open Space Model Lab — a black hole strips gas from a star"></a>
+<a href="https://sergey-morev.github.io/particle-model-lab/"><img src="assets/particle.png" width="49%" alt="Open Particle Model Lab — simulated Higgs decay tracks in a detector"></a>
 
 **[Space Model Lab v3](https://github.com/sergey-morev/space-model-lab-v3)**
 
