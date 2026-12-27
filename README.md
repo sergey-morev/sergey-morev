@@ -25,9 +25,22 @@ This profile brings together selected experiments, computational models, and met
 [![Educational sandbox](https://img.shields.io/badge/Type-educational%20sandbox-475569?style=flat-square)](https://github.com/sergey-morev/space-model-lab-v3/blob/8b59bfbbb5a9cf1661a4c489a07561baa8e58bd2/README.md)
 [![Verification scripts](https://img.shields.io/badge/Inspect-baseline%20script-334155?style=flat-square)](https://github.com/sergey-morev/space-model-lab-v3/blob/8b59bfbbb5a9cf1661a4c489a07561baa8e58bd2/src/dev/baseline.js)
 
-A browser-based Newtonian N-body sandbox and a case study in structured multi-agent development. The simulation uses normalized educational units, with invariant-checking scripts and decision records available for inspection.
+Move a planet and watch its orbit change. This 2D gravity sandbox tracks energy and momentum as you experiment. It starts with Newtonian gravity and lets you explore a first relativistic correction in selected scenes. The repository also documents how we check the simulation during multi-agent development.
+
+**[Particle Model Lab](https://github.com/sergey-morev/particle-model-lab)**
+
+[![GitHub Pages demo](https://img.shields.io/badge/Demo-GitHub%20Pages-16a34a?style=flat-square)](https://sergey-morev.github.io/particle-model-lab/)
+[![Weigh the Z](https://img.shields.io/badge/Study-Weigh%20the%20Z-334155?style=flat-square)](https://sergey-morev.github.io/particle-model-lab/task-z.html)
+
+How do you measure the mass of a particle that decays almost immediately? Explore simulated detector tracks, then use real CMS collision data to estimate the Z boson mass and your uncertainty before checking the published value.
 
 ### AI-Assisted Research & Development
+
+**[Start System](https://github.com/sergey-morev/start-system)**
+
+[![Draft v0.1](https://img.shields.io/badge/Status-draft%20v0.1-475569?style=flat-square)](https://github.com/sergey-morev/start-system#status)
+
+A short guide for people building their first project with AI. It helps owners decide what counts as finished, what evidence to ask for and when to pause. The draft still needs testing with people outside the original projects.
 
 **[Allocortex](https://github.com/sergey-morev/allocortex)**
 
